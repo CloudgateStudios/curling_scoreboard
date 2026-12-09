@@ -9,7 +9,7 @@ import 'package:material_ui/material_ui.dart';
 
 Widget wrapWithMaterialApp(Widget child) {
   return MaterialApp(
-    localizationsDelegates: appLocalizationsDelegates,
+    localizationsDelegates: AppLocalizations.localizationsDelegates,
     supportedLocales: AppLocalizations.supportedLocales,
     home: Scaffold(body: child),
   );
