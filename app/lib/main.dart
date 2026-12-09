@@ -84,7 +84,7 @@ class CurlingScoreboardApp extends StatelessWidget {
                 child: child!,
               ),
             ),
-      localizationsDelegates: appLocalizationsDelegates,
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       theme: ThemeData(
         colorSchemeSeed: Constants.primaryThemeColor,

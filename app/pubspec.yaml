@@ -4,7 +4,7 @@ publish_to: "none"
 version: 0.9.0
 environment:
   sdk: ">=3.8.0 <4.0.0"
-  flutter: 3.50.0
+  flutter: 3.50.2
 dependencies:
   cloud_firestore: ^7.2.0
   cloud_functions: ^7.1.0

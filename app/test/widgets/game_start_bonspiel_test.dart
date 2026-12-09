@@ -98,7 +98,7 @@ void main() {
     CurlingGame? started;
     await tester.pumpWidget(
       MaterialApp(
-        localizationsDelegates: appLocalizationsDelegates,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         // As the app sets it from the club's clock.
         builder: (context, child) => MediaQuery(

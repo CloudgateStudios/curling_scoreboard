@@ -14,7 +14,7 @@ void main() {
 
     await tester.pumpWidget(
       const MaterialApp(
-        localizationsDelegates: appLocalizationsDelegates,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: [Locale('en', '')],
         home: GameStartDialog(),
       ),
@@ -41,7 +41,7 @@ void main() {
     CurlingGame? started;
     await tester.pumpWidget(
       MaterialApp(
-        localizationsDelegates: appLocalizationsDelegates,
+        localizationsDelegates: AppLocalizations.localizationsDelegates,
         supportedLocales: AppLocalizations.supportedLocales,
         home: Builder(
           builder: (context) => TextButton(

@@ -82,12 +82,10 @@ description, read through `context.l10n`. `flutter pub get` regenerates
 
 Material widgets come from `package:material_ui`, not
 `package:flutter/material.dart`, which Flutter 3.50 deprecated. Give every
-`MaterialApp`, in the app and in tests, `appLocalizationsDelegates` from
-`l10n.dart` rather than `AppLocalizations.localizationsDelegates`. The
-generated list still holds the old `flutter_localizations` delegates, which
-`material_ui` widgets never read, and `l10n.yaml` adds an ignore to the
-generated files for them. Both go away once gen-l10n writes the new
-delegates ([flutter#191072](https://github.com/flutter/flutter/issues/191072)).
+`MaterialApp`, in the app and in tests,
+`AppLocalizations.localizationsDelegates`. It pairs the scoreboard's own text
+with the `material_ui` delegates, which widgets such as tooltips and the time
+picker need.
 
 ## The API docs pages
 
