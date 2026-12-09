@@ -18,8 +18,8 @@
   "devDependencies": {
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.6",
-    "@types/node": "^24.19.2",
-    "oxlint": "^1.95.0",
+    "@types/node": "^24.19.4",
+    "oxlint": "^1.96.0",
     "typescript": "^7.0.2"
   },
   "overrides": {
