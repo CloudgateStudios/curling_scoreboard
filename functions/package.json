@@ -12,14 +12,14 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^5.3.0",
-    "firebase-admin": "^14.5.1",
+    "firebase-admin": "^14.6.0",
     "firebase-functions": "^7.4.0"
   },
   "devDependencies": {
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.6",
-    "@types/node": "^24.19.4",
-    "oxlint": "^1.97.0",
+    "@types/node": "^24.19.5",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2"
   },
   "overrides": {
