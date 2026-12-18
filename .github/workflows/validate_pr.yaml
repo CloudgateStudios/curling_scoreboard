@@ -32,7 +32,7 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
       - name: Check Spelling
-        uses: streetsidesoftware/cspell-action@6775881c37fa4d293f36b318316d59d03c839b39 # v9.3.0
+        uses: streetsidesoftware/cspell-action@8b9cb07fd664a567beafb195df6be8dd0e0aa510 # v10.0.0
         with:
           files: "**/*.{md,dart,ts,tsx,yaml,yml,html,css}"
           config: .github/cspell.json
@@ -100,7 +100,7 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
       - name: Setup Flutter
-        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
       - name: Get Flutter Packages
@@ -126,7 +126,7 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
       - name: Setup Flutter
-        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
       - name: Set up Java
@@ -175,7 +175,7 @@ jobs:
       - name: Checkout Repo
         uses: actions/checkout@v7
       - name: Setup Flutter
-        uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version-file: app/pubspec.yaml
       - name: Setup Translations Cleaner
