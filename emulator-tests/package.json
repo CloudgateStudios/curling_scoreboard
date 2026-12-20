@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "firebase-admin": "^14.6.0",
-    "firebase-tools": "^15.40.0"
+    "firebase-tools": "^16.0.1"
   },
   "overrides": {
     "@grpc/grpc-js": "^1.14.5",

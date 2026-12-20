@@ -118,7 +118,7 @@ The app and admin portal always talk to the live dev project's deployed function
 firebase deploy --only functions --project curling-scoreboard-dev
 ```
 
-Before that, the functions and the Firestore rules can be tested locally against the Firebase emulators (needs Java 21 or later):
+Before that, the functions and the Firestore rules can be tested locally against the Firebase emulators (needs Java 25 or later):
 
 ```bash
 cd emulator-tests

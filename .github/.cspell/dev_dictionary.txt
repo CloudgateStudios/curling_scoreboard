@@ -8,6 +8,7 @@ firestore
 fvmrc
 gstatic
 iamcredentials
+libexec
 ltrb
 maxage
 mindmap
@@ -24,6 +25,7 @@ subcollection
 subcollections
 subshell
 superadmin
+temurin
 unpair
 unpairing
 unpairs

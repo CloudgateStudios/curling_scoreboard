@@ -28,17 +28,21 @@ npm run test:functions  # builds functions/, then tests them
 npm run test:smoke      # builds functions/, then plays the smoke test game
 ```
 
-The emulators need a Java runtime (21 or later). macOS ships a stub `java`
-that only prints an installation prompt, so if you see
+The emulators need a Java runtime (25 or later), because `firebase-tools` 16
+dropped older versions. macOS ships a stub `java` that only prints an
+installation prompt, so if you see
 
 ```
 Error: Process `java -version` has exited with code 1.
 ```
 
-point `JAVA_HOME` at a real JDK. Android Studio bundles one:
+install a JDK 25 and point `JAVA_HOME` at it. The JDK that Android Studio
+bundles may be older than 25, so check `java -version` before using it. On
+macOS, Temurin from Homebrew works:
 
 ```sh
-export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+brew install --cask temurin@25
+export JAVA_HOME="$(/usr/libexec/java_home -v 25)"
 export PATH="$JAVA_HOME/bin:$PATH"
 ```
 
