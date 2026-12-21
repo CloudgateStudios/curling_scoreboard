@@ -46,7 +46,7 @@ npm run build
 npm run lint
 ```
 
-**Firestore rules and functions** (`emulator-tests/`, needs Java 21 or later)
+**Firestore rules and functions** (`emulator-tests/`, needs Java 25 or later)
 
 ```bash
 npm test

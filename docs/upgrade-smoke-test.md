@@ -14,7 +14,7 @@ merge reaches dev is in [Deploys and updates](architecture/deploys-and-updates.m
 ## What you need
 
 - A clone of the repo on `main`, with the upgrade merged.
-- The Node version in `.nvmrc`, and Java 21 or later for the emulators.
+- The Node version in `.nvmrc`, and Java 25 or later for the emulators.
 - `gh` signed in to GitHub.
 - `gcloud` signed in with access to `curling-scoreboard-dev`, twice over:
   `gcloud auth login` for the commands below, and
