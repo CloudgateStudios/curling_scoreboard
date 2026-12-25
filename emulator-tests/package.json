@@ -14,7 +14,7 @@
     "firebase": "^13.5.1"
   },
   "devDependencies": {
-    "firebase-admin": "^14.6.0",
+    "firebase-admin": "^14.7.0",
     "firebase-tools": "^16.0.1"
   },
   "overrides": {
