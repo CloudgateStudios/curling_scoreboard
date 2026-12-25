@@ -31,7 +31,7 @@ jobs:
       - run: flutter build web --wasm -t lib/main.dart --dart-define=FIREBASE_ENV=dev --dart-define=BUILD_ID=$BUILD_ID
       - name: Write build manifest
         run: echo "{\"buildId\":\"$BUILD_ID\"}" > build/web/build.json
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.12.0
         with:
           repoToken: "${{ secrets.GITHUB_TOKEN }}"
           firebaseServiceAccount: "${{ secrets.FIREBASE_SERVICE_ACCOUNT_CURLING_SCOREBOARD_DEV }}"
@@ -41,7 +41,7 @@ jobs:
           firebaseToolsVersion: 15.34.2
           target: app
       # Tell open scoreboards about the new build so they reload between games.
-      - uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+      - uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
         with:
           credentials_json: "${{ secrets.FIREBASE_SERVICE_ACCOUNT_CURLING_SCOREBOARD_DEV }}"
       - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
